@@ -1,0 +1,10 @@
+CREATE TABLE Mecanico (
+    cod_mecanico INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    endereco VARCHAR(150),
+    especialidade VARCHAR(80),
+    id_equipe INT,
+
+    FOREIGN KEY (id_equipe)
+        REFERENCES Equipe(id_equipe)
+);
