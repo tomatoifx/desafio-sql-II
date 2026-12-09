@@ -1,0 +1,5 @@
+CREATE TABLE Peca (
+    id_peca INT AUTO_INCREMENT PRIMARY KEY,
+    descricao VARCHAR(100) NOT NULL,
+    valor_unitario DECIMAL(10,2) NOT NULL
+);
