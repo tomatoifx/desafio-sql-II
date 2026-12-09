@@ -1,0 +1,14 @@
+CREATE TABLE OS_Peca (
+    numero_os INT,
+    id_peca INT,
+    quantidade INT NOT NULL,
+    valor_unitario DECIMAL(10,2) NOT NULL,
+
+    PRIMARY KEY (numero_os, id_peca),
+
+    FOREIGN KEY (numero_os)
+        REFERENCES OrdemServico(numero_os),
+
+    FOREIGN KEY (id_peca)
+        REFERENCES Peca(id_peca)
+);
