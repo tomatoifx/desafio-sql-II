@@ -1,0 +1,11 @@
+CREATE TABLE Veiculo (
+    id_veiculo INT AUTO_INCREMENT PRIMARY KEY,
+    placa VARCHAR(10) NOT NULL UNIQUE,
+    modelo VARCHAR(60),
+    marca VARCHAR(50),
+    ano INT,
+    id_cliente INT NOT NULL,
+
+    FOREIGN KEY (id_cliente)
+        REFERENCES Cliente(id_cliente)
+);
