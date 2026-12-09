@@ -1,0 +1,13 @@
+CREATE TABLE OS_Servico (
+    numero_os INT,
+    id_servico INT,
+    valor_servico DECIMAL(10,2) NOT NULL,
+
+    PRIMARY KEY (numero_os, id_servico),
+
+    FOREIGN KEY (numero_os)
+        REFERENCES OrdemServico(numero_os),
+
+    FOREIGN KEY (id_servico)
+        REFERENCES Servico(id_servico)
+);
