@@ -1,0 +1,8 @@
+SELECT
+    os.numero_os,
+
+    COALESCE(SUM(DISTINCT os.valor_total), 0)
+        AS valor_os
+
+FROM OrdemServico os
+GROUP BY os.numero_os;
