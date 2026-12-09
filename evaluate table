@@ -1,0 +1,16 @@
+SELECT
+    os.numero_os,
+
+    COALESCE((
+        SELECT SUM(s.valor_servico)
+        FROM OS_Servico s
+        WHERE s.numero_os = os.numero_os
+    ), 0)
+    +
+    COALESCE((
+        SELECT SUM(p.quantidade * p.valor_unitario)
+        FROM OS_Peca p
+        WHERE p.numero_os = os.numero_os
+    ), 0) AS valor_total
+
+FROM OrdemServico os;
