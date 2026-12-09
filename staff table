@@ -1,0 +1,4 @@
+CREATE TABLE Equipe (
+    id_equipe INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(60) NOT NULL
+);
